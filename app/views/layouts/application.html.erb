@@ -12,12 +12,14 @@
   </head>
 
   <body>
-     <nav class="navbar bg-light mb-4">
+    <nav class="navbar bg-light mb-4">
       <div class="container">
-      <%= link_to "All Restaurants", root_path, class: "nav-link d-inline" %> |
+      <%= link_to "All Restaurants", restaurants_path, class: "nav-link d-inline" %> |
       <%= link_to "Add New Restaurant", new_restaurant_path, class: "nav-link d-inline" %>
       </div>
     </nav>
-    <%= yield %>
+    <div class="container">
+      <%= yield %>
+    </div>
   </body>
 </html>
